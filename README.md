@@ -228,6 +228,12 @@ export SUBTITLE_FONT=/path/to/your/font.ttc
 - 调用火山引擎、OpenRouter 等第三方 API 会产生费用（例如 Seedance 实测约 1 元/秒），并需遵守各平台的服务条款与内容规范。项目规则要求每个脚本首次运行前先说明用途和预估费用，批量调用前先跑单条试验。
 - 方法论里的模型参数与避坑经验来自 2026 年的实测，模型升级后请自行复核。
 
+### 联系方式
+
+欢迎交流合作、反馈问题：📧 [18211131052@163.com](mailto:18211131052@163.com)
+
+也可以直接在本仓库提 Issue。
+
 ### 许可证
 
 [MIT](LICENSE)
@@ -382,6 +388,12 @@ Font size is set with `SUBTITLE_FONT_SIZE` (default 34).
 - Calling Volcengine, OpenRouter and other third-party APIs costs money (Seedance measured at roughly CNY 1 per second of video) and is subject to each provider's terms and content policies. The project rules require stating each script's purpose and estimated cost before its first run, and testing a single item before any batch.
 - Model parameters and pitfalls in the methodology come from 2026 testing; re-check them after model upgrades.
 - Documentation, skills and prompts are written in Chinese.
+
+### Contact
+
+Questions, feedback or collaboration: 📧 [18211131052@163.com](mailto:18211131052@163.com)
+
+You can also open an issue in this repository.
 
 ### License
 
