@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-无libass环境的字幕烧录方案：读SRT → PIL渲染每条字幕为1280x720透明PNG（苹方字体，
+无libass环境的字幕烧录方案：读SRT → PIL渲染每条字幕为1280x720透明PNG（中文字体可配，
 白字黑边，底部居中）→ ffmpeg overlay 按时间区间叠加 → 出成片。
 用法：python3 scripts/burn_subs_pil.py <rough.mp4> <srt> <输出.mp4>
 """
@@ -12,7 +12,27 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1280, 720
-FONT = ImageFont.truetype("/System/Library/Fonts/PingFang.ttc", 34)
+# 字幕字体：优先读环境变量 SUBTITLE_FONT（字体文件路径），否则按系统依次尝试常见中文字体。
+# Subtitle font: set SUBTITLE_FONT to a font file path; otherwise common CJK fonts are tried per OS.
+FONT_CANDIDATES = [
+    os.environ.get("SUBTITLE_FONT", ""),
+    "/System/Library/Fonts/PingFang.ttc",                       # macOS
+    "C:/Windows/Fonts/msyh.ttc",                                # Windows 微软雅黑
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",   # Linux (Debian/Ubuntu)
+    "/usr/share/fonts/noto-cjk/NotoSansCJK-Regular.ttc",        # Linux (Arch/Fedora)
+]
+FONT_SIZE = int(os.environ.get("SUBTITLE_FONT_SIZE", "34"))
+
+
+def load_font():
+    for path in FONT_CANDIDATES:
+        if path and os.path.exists(path):
+            return ImageFont.truetype(path, FONT_SIZE)
+    sys.exit("找不到中文字体，请设置环境变量 SUBTITLE_FONT=<字体文件路径> / "
+             "No CJK font found; set SUBTITLE_FONT=<path to font file>")
+
+
+FONT = load_font()
 MARGIN_BOTTOM = 42
 
 
