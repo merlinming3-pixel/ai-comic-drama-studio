@@ -27,7 +27,8 @@
 | `docs/methodology/` | 分镜图写法、图生视频提示词、节奏与连续性等方法论与实测台账 |
 | `docs/skill-changelog/` | 技能包 v2 → v4 各版本安装说明与变更 |
 | `projects/yinguoyan/` | 完整示例项目《因果眼》：剧本、资产卡、分镜表、配音清单、脚本 |
-| `projects/*/scripts/` | 其他项目的生产脚本（生图 / 视频 / 配音 / 批量并发提交） |
+| `projects/qiyuanzhicheng/` | 完整示例项目《起源之城》：调研对齐、规则设定、剧本、资产卡、导演处理稿、分镜与提示词、脚本 |
+| `projects/liaochen/scripts/`、`projects/fantuan/scripts/` | 另外两个项目的通用生产脚本（生图 / 视频 / 批量并发提交 / 剧本校对） |
 
 ### 五个技能
 
@@ -50,7 +51,7 @@
 
 ### 说明
 
-- 《因果眼》为原创示例项目。其他项目目录仅保留生产脚本，不含剧本与小说文本。
+- 《因果眼》《起源之城》为原创示例项目。其他项目目录仅保留通用生产脚本，不含剧本与小说文本。
 - 调用火山引擎、OpenRouter 等第三方 API 会产生费用，并需遵守各平台的服务条款与内容规范。
 
 ### 许可证
@@ -82,7 +83,8 @@ Script (series outline → episode outlines → dialogue script)
 | `docs/methodology/` | Methodology for storyboard images, video prompts, pacing & continuity, plus test logs |
 | `docs/skill-changelog/` | Install notes & changes for skill pack v2 → v4 |
 | `projects/yinguoyan/` | Full sample project *Yin Guo Yan*: script, asset cards, shot lists, voice sheets, scripts |
-| `projects/*/scripts/` | Production scripts from other projects (image / video / TTS / concurrent batch runners) |
+| `projects/qiyuanzhicheng/` | Full sample project *Qi Yuan Zhi Cheng* (City of Origins): research, world rules, script, asset cards, director's treatments, shot lists & prompts, scripts |
+| `projects/liaochen/scripts/`, `projects/fantuan/scripts/` | Generic production scripts from two other projects (image / video / concurrent batch runners / script checker) |
 
 ### The five skills
 
@@ -105,7 +107,7 @@ Script (series outline → episode outlines → dialogue script)
 
 ### Notes
 
-- *Yin Guo Yan* is an original sample project. Other project folders contain production scripts only — no screenplay or novel text.
+- *Yin Guo Yan* and *Qi Yuan Zhi Cheng* are original sample projects. Other project folders contain generic production scripts only — no screenplay or novel text.
 - Calling Volcengine, OpenRouter and other third-party APIs incurs costs and is subject to each provider's terms and content policies.
 - Documentation and prompts are written in Chinese.
 
