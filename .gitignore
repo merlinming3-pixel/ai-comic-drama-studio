@@ -1,0 +1,67 @@
+# ---------- 密钥 / Secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+.secrets/
+credentials*.json
+*cookie*
+*token*.json
+
+# Claude Code 本地配置（可能含个人设置）/ local Claude Code settings
+.claude/
+
+# ---------- 生成物 / Generated media ----------
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+*.zip
+*.skill
+*.docx
+
+# 生产目录中的生成内容 / generated content in production folders
+**/02_assets/_gen/
+**/02_assets/char/*.png
+**/05_clips/**/*.mp4
+**/06_final/
+**/99_淘汰区/
+
+# 任务记录与日志（含本机绝对路径）/ job records & logs (contain local absolute paths)
+**/scripts/jobs_*.json
+*.log
+**/_edit/list.txt
+**/_concat.txt
+
+# ---------- 模型与缓存 / Models & caches ----------
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+models/
+__pycache__/
+*.py[cod]
+.cache/
+.venv/
+venv/
+
+# ---------- 系统 / OS & editors ----------
+.DS_Store
+__MACOSX/
+Thumbs.db
+.idea/
+.vscode/
